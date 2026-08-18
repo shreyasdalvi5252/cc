@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "LeetCode Helper Bot",
+  "version": "1.0",
+  "description": "Floating AI helper for LeetCode",
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
